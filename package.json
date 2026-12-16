@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "description": "SignalX Private Launch \u2014 commit-reveal private launchpad on Flap Pool Launch (BNB Chain). Live BSC Testnet reads, real in-browser commitment hashing, clearly-labelled lifecycle simulation.",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "chai": "^4.4.0",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "signalx-private-launch",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "compile": "hardhat compile",
+    "test:contracts": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy-testnet.cjs --network bscTestnet"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
